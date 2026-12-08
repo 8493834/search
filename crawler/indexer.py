@@ -81,19 +81,9 @@ def build_index(pages, out_dir):
         shards[shard_of(term, n_shards)][term] = flat
 
     data_dir = out_dir
-    # Files in docs/data that are NOT part of the index (hand-written ones like panels.json) must survive the rebuild.
-    keep = {}
-    for name in ("panels.json",):
-        fp = os.path.join(data_dir, name)
-        if os.path.isfile(fp):
-            with open(fp, "rb") as f:
-                keep[name] = f.read()
     if os.path.isdir(data_dir):
         shutil.rmtree(data_dir)
     os.makedirs(data_dir)
-    for name, blob in keep.items():
-        with open(os.path.join(data_dir, name), "wb") as f:
-            f.write(blob)
 
     def dump(name, obj):
         with open(os.path.join(data_dir, name), "w", encoding="utf-8") as f:

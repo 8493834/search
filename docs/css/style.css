@@ -281,3 +281,10 @@ dialog.pin .hint { margin: 0 0 .8rem; }
 .pin-in { display: block; width: 100%; margin: 0 0 .6rem; padding: .65rem .8rem; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; font-size: 1.1rem; letter-spacing: .25em; }
 .pin-in::placeholder { letter-spacing: normal; font-size: .9rem; }
 .pin-err { color: var(--danger); min-height: 1.2em; margin: 0 0 .5rem; font-size: .9rem; }
+
+/* SPS Search AI badge */
+.ai-badge { border-radius: 50%; background: #fff; flex: none; }
+.overview .ov-head { display: flex; align-items: center; gap: 8px; }
+.card.setting .ai-badge { margin-right: 4px; align-self: flex-start; }
+.kp-source { font-size: .8rem; color: var(--muted, #5b6770); margin: 10px 0 0; }
+.kp-source a { color: inherit; }

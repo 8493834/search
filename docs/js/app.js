@@ -203,6 +203,11 @@ function panelCard(p) {
     h("p", { class: "kp-sum" }, p.summary),
     rows.length ? h("dl", {}, rows.flatMap(([k, v]) => [k ? h("dt", {}, k) : null, h("dd", {}, v)])) : null,
     links.length ? h("div", { class: "kp-links" }, links) : null,
+    p.source ? h("p", { class: "kp-source" },
+      "The summary is from ", h("a", { href: safeHref(p.source.url), rel: "noopener noreferrer" }, `${p.source.name}: ${p.source.title}`),
+      p.source.shortened ? " (shortened)" : "", ", used under ",
+      h("a", { href: safeHref(p.source.licenseUrl), rel: "noopener noreferrer" }, p.source.license), ". ",
+      h("a", { href: safeHref(p.source.historyUrl), rel: "noopener noreferrer" }, "Authors and page history"), ".") : null,
     h("p", { class: "kp-fine" }, p.requestedBy ? "Added by request and reviewed by the site admin. " : "Compiled by SPS Search from public information. ",
       "It may be out of date. ", h("a", { href: "#/panel-request" }, "Request or improve a panel")));
 }
@@ -323,7 +328,7 @@ async function viewSearch(q) {
     const quotes = useAI ? h("details", { class: "ov-quotes" }, h("summary", {}, "Quoted from the results"), body) : null;
     if (useAI) runAI(ai, res, ov, quotes);
     return h("aside", { class: "overview", "aria-label": "Overview" },
-      h("h2", {}, "Overview"), ai, quotes || body,
+      h("h2", { class: useAI ? "ov-head" : "" }, useAI ? h("img", { class: "ai-badge", src: "img/ai-badge-192.png", alt: "", width: 28, height: 28 }) : null, useAI ? "SPS Search AI Overview" : "Overview"), ai, quotes || body,
       h("p", { class: "ov-src" }, "Sources: ", ov.sources.map((x, i) => [i ? " · " : "", h("a", { href: safeHref(x.url), rel: "noopener noreferrer" }, `[${x.n}] ${x.title}`)]).flat()),
       h("p", { class: "ov-fine" }, "Quoted automatically from the top results unless the AI option is on. It can miss context. Turn it off in Settings."));
   }
@@ -398,6 +403,7 @@ function viewSettings() {
   const aiSw = mkSwitch("aionline", "ai-label");
   if (!ready) { aiSw.disabled = true; aiSw.setAttribute("aria-checked", "false"); }
   const aiRow = h("div", { class: "card setting" },
+    h("img", { class: "ai-badge", src: "img/ai-badge-192.png", alt: "SPS Search AI", width: 56, height: 56 }),
     h("div", { class: "info" }, h("strong", { id: "ai-label" }, "AI-written overview (online)"),
       h("p", { class: "sub" }, "Needs Overview above to be on. Asks a free AI service to write the summary. Nothing is downloaded to your device. Your search words and the top result snippets are sent to Cloudflare to do this. It can be wrong and has a daily limit; if it fails you get the quoted version. Off by default."),
       ready ? null : h("p", { class: "hint" }, "Not set up yet. The site owner needs to follow SETUP-OVERVIEW.md.")),
