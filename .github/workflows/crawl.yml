@@ -2,7 +2,7 @@ name: Crawl and rebuild search index
 
 on:
   schedule:
-    - cron: "0 3 * * 1"   
+    - cron: "0 3 * * 1"
   workflow_dispatch:       
 
 permissions:
@@ -19,14 +19,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # A personal token (secret PUSH_TOKEN) so the push counts as you and can use the ruleset's "Repository admin" bypass.
-          # If the secret isn't set, this falls back to the normal token (and the push is refused while main is protected).
+        
           token: ${{ secrets.PUSH_TOKEN || github.token }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Crawl approved sites and build the index
         run: python crawler/build.py
+      - name: Refresh knowledge panel summaries from Wikipedia
+        continue-on-error: true
+        run: python crawler/wiki.py
       - name: Commit the new index
         run: |
           git config user.name "sps-search-bot"
