@@ -81,9 +81,13 @@ def build_index(pages, out_dir):
         shards[shard_of(term, n_shards)][term] = flat
 
     data_dir = out_dir
-    if os.path.isdir(data_dir):
-        shutil.rmtree(data_dir)
-    os.makedirs(data_dir)
+    # Only the index files are replaced. Anything else in docs/data (panels.json, which is written by hand) is left alone.
+    KEEP = {"panels.json"}
+    os.makedirs(data_dir, exist_ok=True)
+    for name in os.listdir(data_dir):
+        fp = os.path.join(data_dir, name)
+        if name not in KEEP and os.path.isfile(fp):
+            os.remove(fp)
 
     def dump(name, obj):
         with open(os.path.join(data_dir, name), "w", encoding="utf-8") as f:

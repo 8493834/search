@@ -261,7 +261,7 @@ async function viewSearch(q) {
         const own = ov.sentences.filter((x) => x.url === r.url).map((x) => x.text).join(" ");
         return `${r.title || r.url}. ${own || r.description || (r.text || "").slice(0, 500)}`.slice(0, 800);
       });
-      const srcFor = (n) => (n <= passages.length - (panel ? 1 : 0) ? res.results[n - 1] : panel && n === passages.length ? { url: panel.website || "#/search?q=" + encodeURIComponent(q) } : null);
+      const srcFor = (n) => (n <= passages.length - (panel ? 1 : 0) ? res.results[n - 1] : panel && n === passages.length ? { url: (panel.source && panel.source.url) || panel.website || "#/search?q=" + encodeURIComponent(q) } : null);
       if (panel) passages.push(`${panel.name} (${panel.type}). ${panel.summary} ${(panel.facts || []).join(". ")}`.slice(0, 800));
       // Try each helper in turn; move on if one is blocked, down or times out.
       let text = "", lastErr = null; const errs = [];

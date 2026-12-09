@@ -1,3 +1,13 @@
+"""Fills knowledge-panel summaries from Wikipedia (the MediaWiki API) and records where each came from.
+
+Runs in the weekly crawl, so visitors' searches are never sent to Wikipedia: only the page titles already listed in
+docs/data/panels.json (the "wiki" field) are looked up, here, by the crawler.
+
+For each panel with a "wiki" title this sets:
+  summary  the first few sentences of the Wikipedia article (unless the panel has "keepSummary": true)
+  source   { name, title, url, historyUrl, license, licenseUrl, rev, fetched, shortened }  - used for the credit line
+It never fails the crawl: if Wikipedia can't be reached, panels are left exactly as they were.
+"""
 import json
 import os
 import re

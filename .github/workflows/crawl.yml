@@ -2,7 +2,7 @@ name: Crawl and rebuild search index
 
 on:
   schedule:
-    - cron: "0 3 * * 1"
+    - cron: "0 3 * * 1"   
   workflow_dispatch:       
 
 permissions:
@@ -19,13 +19,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-        
+          # A personal token (secret PUSH_TOKEN) so the push counts as you and can use the ruleset's "Repository admin" bypass.
           token: ${{ secrets.PUSH_TOKEN || github.token }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Crawl approved sites and build the index
         run: python crawler/build.py
+      - name: Make sure panels.json is still there
+        run: |
+          if [ ! -f docs/data/panels.json ]; then
+            echo "panels.json went missing, restoring it"
+            git checkout HEAD -- docs/data/panels.json || true
+          fi
       - name: Refresh knowledge panel summaries from Wikipedia
         continue-on-error: true
         run: python crawler/wiki.py
