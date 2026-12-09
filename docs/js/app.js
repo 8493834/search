@@ -3,6 +3,7 @@ import { SearchEngine, buildOverview, tokenize, stem } from "./engine.js";
 import { getSetting, setSetting } from "./settings.js";
 import * as pf from "./profiles.js";
 import * as sync from "./sync.js";
+import * as wikipedia from "./wikipedia.js";
 import * as be from "./backend.js";
 import { findPanel, factPairs, aliasesFor, linkPairs, LINK_SITES } from "./panels.js";
 import { firstVisit, reviewAgreements, requireConsent, hasConsent, getConsent, saveConsent, featureCard, reviewLine, legalLink, FEATURES } from "./legal.js";
@@ -208,7 +209,7 @@ function panelCard(p) {
       p.source.shortened ? " (shortened)" : "", ", used under ",
       h("a", { href: safeHref(p.source.licenseUrl), rel: "noopener noreferrer" }, p.source.license), ". ",
       h("a", { href: safeHref(p.source.historyUrl), rel: "noopener noreferrer" }, "Authors and page history"), ".") : null,
-    h("p", { class: "kp-fine" }, p.requestedBy ? "Added by request and reviewed by the site admin. " : "Compiled by SPS Search from public information. ",
+    h("p", { class: "kp-fine" }, p.live ? "Looked up on Wikipedia when you searched. " : p.requestedBy ? "Added by request and reviewed by the site admin. " : "Compiled by SPS Search from public information. ",
       "It may be out of date. ", h("a", { href: "#/panel-request" }, "Request or improve a panel")));
 }
 
@@ -255,7 +256,7 @@ async function viewSearch(q) {
   async function runAI(el, res, ov, quotes) {
     try {
       // If a knowledge panel matches (e.g. Google), it is a checked source too, so thin pages don't leave the AI empty-handed.
-      const panel = await loadPanels().then((all) => findPanel(q, all)).catch(() => null);
+      const panel = await loadPanels().then((all) => findPanel(q, all)).catch(() => null) || await wikipedia.lookup(q);
       const nRes = panel ? 4 : 5; // the helpers accept at most 5 sources
       const passages = res.results.slice(0, nRes).map((r) => {
         const own = ov.sentences.filter((x) => x.url === r.url).map((x) => x.text).join(" ");
@@ -346,6 +347,10 @@ async function viewSearch(q) {
       loadPanels().then((all) => {
         const p = findPanel(q, all);
         if (p && !document.querySelector(".kp")) meta.after(panelCard(p));
+        else if (!p) wikipedia.lookup(q).then((w) => { // only if the person is still looking at this search
+          const now = new URLSearchParams((location.hash.split("?")[1] || "")).get("q");
+          if (w && now === q && !document.querySelector(".kp")) meta.after(panelCard(w));
+        }).catch(() => {});
       }).catch(() => {});
     }
     if (offset === 0) {
@@ -388,6 +393,11 @@ function viewSettings() {
     const b = h("button", { class: "switch", role: "switch", "aria-checked": String(!!getSetting(key)), "aria-labelledby": labelId }, h("span", { class: "knob" }));
     b.onclick = async () => {
       const next = b.getAttribute("aria-checked") !== "true";
+      if (next && key === "wikipedia") { // Wikipedia lookups need their own agreement first
+        const had = hasConsent("wiki");
+        if (!(await requireConsent("wiki"))) return;
+        if (!had) { setSetting(key, true); toast("Saved."); viewSettings(); return; }
+      }
       if (next && key === "aionline") { // AI needs its own agreement first
         const had = hasConsent("ai");
         if (!(await requireConsent("ai"))) return;
@@ -408,12 +418,18 @@ function viewSettings() {
       h("p", { class: "sub" }, "Needs Overview above to be on. Asks a free AI service to write the summary. Nothing is downloaded to your device. Your search words and the top result snippets are sent to Cloudflare to do this. It can be wrong and has a daily limit; if it fails you get the quoted version. Off by default."),
       ready ? null : h("p", { class: "hint" }, "Not set up yet. The site owner needs to follow SETUP-OVERVIEW.md.")),
     aiSw);
+  const wikiSw = mkSwitch("wikipedia", "wiki-label");
+  const wikiRow = h("div", { class: "card setting" },
+    h("div", { class: "info" }, h("strong", { id: "wiki-label" }, "Wikipedia lookups (online)"),
+      h("p", { class: "sub" }, "When your search has no built-in knowledge panel, look it up on Wikipedia and show a short summary with a link and credit. Your search words are sent to Wikipedia to do this. It can be wrong or out of date. Off by default.")),
+    wikiSw);
   $app.replaceChildren(h("section", { class: "page" }, h("h1", {}, "Settings"),
     h("div", { class: "card setting" },
       h("div", { class: "info" }, h("strong", { id: "ov-label" }, "Overview"),
         h("p", { class: "sub" }, "Show a short summary above search results, built from sentences in the top results with links to where each came from. It is not written by an AI language model. Off by default.")),
       sw),
     aiRow,
+    wikiRow,
     note,
     profilesCard(),
     agreementsCard()));
@@ -650,12 +666,13 @@ function agreementsCard() {
   const row = (label, v) => h("p", { class: "sub", style: "margin:.2rem 0" }, `${label}: `, h("strong", {}, yes(v)));
   return h("div", { class: "card" },
     h("h2", { style: "margin-top:0;font-size:1.1rem" }, "Your agreements"),
-    row("Terms and Privacy Policy", c.terms), row(FEATURES.ai.label, c.ai), row(FEATURES.submit.label, c.submit), row(FEATURES.signin.label, c.signin),
+    row("Terms and Privacy Policy", c.terms), row(FEATURES.ai.label, c.ai), row(FEATURES.submit.label, c.submit), row(FEATURES.wiki.label, c.wiki), row(FEATURES.signin.label, c.signin),
     h("p", { class: "hint" }, "Saved on this device. ", legalLink("terms.html", "Terms and Conditions"), " · ", legalLink("privacy.html", "Privacy Policy")),
     h("button", { class: "btn", onclick: async () => {
       if (!(await reviewAgreements())) return;
       const now = getConsent() || {};
       if (!now.ai) setSetting("aionline", false);                 // withdrawing the AI agreement switches it off
+      if (!now.wiki) setSetting("wikipedia", false);               // and the same for Wikipedia lookups
       if (!now.signin && state.user) be.signOut();                // and withdrawing sign-in signs you out
       toast("Saved."); viewSettings();
     } }, "Review or change my agreements"));

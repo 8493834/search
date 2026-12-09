@@ -20,9 +20,9 @@
   <main class="page legal">
 
     <h1>Privacy Policy</h1>
-    <p class="meta">SPS Search, its apps and the SPS Search New Tab extension &middot; Last updated 8 december 2026 &middot; Version 2</p>
+    <p class="meta">SPS Search, its apps and the SPS Search New Tab extension &middot; Last updated 17 November 2026 &middot; Version 2</p>
 
-    <div class="note"><strong>The short version.</strong> Searching runs in your browser, and your search words are not sent to us. Your settings, agreements, profiles and saved searches stay on your device. Data leaves your device only if you turn on AI overviews, sign in, or submit a site or panel, and this page says exactly what is sent and where. No ads, no analytics, and we do not sell personal information. Some knowledge panel summaries are taken from Wikipedia by our crawler, not by your browser, so your searches are never sent to Wikipedia. They are used under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence and each panel links to its source and authors.</div>
+    <div class="note"><strong>The short version.</strong> Searching runs in your browser, and your search words are not sent to us. Your settings, agreements, profiles and saved searches stay on your device. Data leaves your device only if you turn on AI overviews or Wikipedia lookups, sign in, or submit a site or panel, and this page says exactly what is sent and where. No ads, no analytics, and we do not sell personal information. Some knowledge panel summaries are taken from Wikipedia by our crawler, not by your browser, so your searches are never sent to Wikipedia. They are used under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence and each panel links to its source and authors.</div>
 
     <h2>1. Who we are</h2>
     <p>"We" means the operator of SPS Search and the SPS Search New Tab extension. Contact: <a href="https://github.com/8493834/search/issues">open an issue on the SPS Search GitHub page</a>.</p>
@@ -30,8 +30,9 @@
     <h2>2. What we handle</h2>
     <table>
       <tr><th>What</th><th>Where it goes</th><th>Why</th></tr>
-      <tr><td><strong>Search words</strong></td><td>Stay in your browser. Searching uses a search index that your browser downloads from this site, and the words sit in the page address after the <code>#</code>, which browsers do not send to servers. They are sent elsewhere only if you turn on AI overviews (section 3). See also the next row.</td><td>To show results</td></tr>
+      <tr><td><strong>Search words</strong></td><td>Stay in your browser. Searching uses a search index that your browser downloads from this site, and the words sit in the page address after the <code>#</code>, which browsers do not send to servers. They are sent elsewhere only if you turn on AI overviews or Wikipedia lookups (see the row below and section 3). See also the next row.</td><td>To show results</td></tr>
       <tr><td><strong>Profiles and search history</strong>: profile names, an optional PIN (kept only as a salted hash, never the PIN itself), and your last 100 searches in each profile with the time</td><td>Your device (browser local storage). Not sent anywhere unless you turn on <em>Save history to my account</em> in Settings; then profiles and history (never PINs) are also saved in Google Firestore under your signed-in account, readable only by that account, until you turn it off and press <em>Delete online copy</em>. If you use the SPS Search New Tab extension, it can share the same data with the Site on your device. Each profile keeps its own history and settings.</td><td>To show recent searches as suggestions, and to separate people who share a device. A PIN is a courtesy lock only and does not encrypt your data. You can turn history off, delete single searches, delete all of them, or delete a whole profile</td></tr>
+      <tr><td><strong>Wikipedia lookups</strong> (off unless you agree and switch it on): your search words, and your internet address, which any website can see</td><td>Wikipedia, run by the Wikimedia Foundation, straight from your browser. We do not receive or store them. Wikipedia has its own <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">privacy policy</a>. Only searches with no built-in knowledge panel are sent.</td><td>To show a short summary of a matching article</td></tr>
       <tr><td><strong>Settings and agreements</strong></td><td>Your device only (browser local storage). Includes your choices (kept per profile), the date you agreed, and a cache so the site can work offline.</td><td>To remember your choices</td></tr>
       <tr><td><strong>Sign-in</strong>: your Google account email, an account ID and, typically, your name and profile picture</td><td>Google, through Firebase Authentication. If Firebase cannot be reached, a backup (Supabase) is used.</td><td>To sign you in. The Site uses and shows your email address</td></tr>
       <tr><td><strong>Site requests</strong>: the address, your description, your account ID and email, the time, the status</td><td>Our database (Google Firestore), copied to a backup (Supabase). Reviewed by the admin.</td><td>To review and add sites</td></tr>
@@ -70,6 +71,7 @@
     <h2>12. Changes</h2>
     <p>We may update this policy. The date and version above show the current one, and you will be asked to agree again if a change matters.</p>
 
+    <div class="note">This is a general template and not legal advice. Have it checked for your situation.</div>
   </main>
   <footer class="foot"><a href="terms.html">Terms and Conditions</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="./#/settings">Your agreements</a></footer>
 </body>

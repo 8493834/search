@@ -14,6 +14,10 @@ export const FEATURES = {
     label: "Submitting sites and knowledge panels",
     detail: "If I submit a site or ask for a knowledge panel, what I send, together with my Google account email address, is stored and reviewed by the site admin. I confirm I own the site or am allowed to submit it, and that the facts I give are true. Approved sites and panels are public, and the email address of the person who requested one is stored with it and can be read publicly.",
   },
+  wiki: {
+    label: "Wikipedia lookups",
+    detail: "If I turn on Wikipedia lookups, when I search for something that has no built-in knowledge panel, my search words are sent to Wikipedia (run by the Wikimedia Foundation) to find a matching article. Wikipedia can see my search words and my internet address, and has its own privacy policy. The summary shown comes from Wikipedia, is used under the CC BY-SA 4.0 licence, and may be wrong or out of date. It is off unless I switch it on.",
+  },
   signin: {
     label: "Signing in with Google",
     detail: "If I sign in, Google shares my email address and basic profile details with SPS Search's sign-in service (Firebase, with Supabase as a backup). My email address is stored with my account and with anything I submit.",
@@ -111,12 +115,13 @@ export async function firstVisit() {
       termsBox(),
       { key: "ai", label: FEATURES.ai.label, detail: FEATURES.ai.detail },
       { key: "submit", label: FEATURES.submit.label, detail: FEATURES.submit.detail },
+      { key: "wiki", label: FEATURES.wiki.label, detail: FEATURES.wiki.detail },
       { key: "signin", label: FEATURES.signin.label, detail: FEATURES.signin.detail },
     ],
     confirm: "Agree and continue", allLabel: "Agree to all", decline: "I don't agree", locked: true,
   });
   if (!res || !res.terms) return false;
-  saveConsent({ terms: true, ai: !!res.ai, submit: !!res.submit, signin: !!res.signin });
+  saveConsent({ terms: true, ai: !!res.ai, submit: !!res.submit, wiki: !!res.wiki, signin: !!res.signin });
   return true;
 }
 
@@ -130,12 +135,13 @@ export async function reviewAgreements() {
       termsBox({ checked: true, disabled: true, detail: "To withdraw this, stop using SPS Search and ask us to delete your data." }),
       { key: "ai", label: FEATURES.ai.label, detail: FEATURES.ai.detail, checked: !!c.ai },
       { key: "submit", label: FEATURES.submit.label, detail: FEATURES.submit.detail, checked: !!c.submit },
+      { key: "wiki", label: FEATURES.wiki.label, detail: FEATURES.wiki.detail, checked: !!c.wiki },
       { key: "signin", label: FEATURES.signin.label, detail: FEATURES.signin.detail, checked: !!c.signin },
     ],
     confirm: "Save", cancel: "Cancel",
   });
   if (!res) return false;
-  saveConsent({ ai: res.ai, submit: res.submit, signin: res.signin });
+  saveConsent({ ai: res.ai, submit: res.submit, wiki: res.wiki, signin: res.signin });
   return true;
 }
 
