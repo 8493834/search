@@ -30,8 +30,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Google&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390441632,
-   "fetched": "2026-12-09",
+   "rev": 1391268231,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -59,8 +59,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Alphabet_Inc.&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389995954,
-   "fetched": "2026-12-09",
+   "rev": 1391340276,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -94,8 +94,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Microsoft&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390386714,
-   "fetched": "2026-12-09",
+   "rev": 1391482424,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -108,7 +108,7 @@
    "apple inc",
    "apple computer"
   ],
-  "summary": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded to market Wozniak's Apple I computer.",
+  "summary": "Apple Inc. is an American multinational technology company known for consumer electronics, software and online services headquartered in Cupertino, California. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies. The company was founded to market Wozniak's Apple I computer.",
   "facts": [
    "Founded: April 1, 1976",
    "Founders: Steve Jobs, Steve Wozniak, Ronald Wayne",
@@ -125,8 +125,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Apple_Inc.&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390518085,
-   "fetched": "2026-12-09",
+   "rev": 1391005983,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -156,8 +156,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Amazon_(company)&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390392288,
-   "fetched": "2026-12-09",
+   "rev": 1391389780,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -188,8 +188,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Meta_Platforms&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390501727,
-   "fetched": "2026-12-09",
+   "rev": 1391069160,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -221,8 +221,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Tesla,_Inc.&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390503310,
-   "fetched": "2026-12-09",
+   "rev": 1391334852,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -254,8 +254,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Netflix&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390002259,
-   "fetched": "2026-12-09",
+   "rev": 1391214710,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -287,8 +287,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=YouTube&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389630553,
-   "fetched": "2026-12-09",
+   "rev": 1391160569,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -319,8 +319,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=OpenAI&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390488720,
-   "fetched": "2026-12-09",
+   "rev": 1391436198,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -332,7 +332,7 @@
    "anthropic",
    "anthropic pbc"
   ],
-  "summary": "Anthropic, PBC (stylized as ANTHROP\\C and A\\) is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.",
+  "summary": "Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised, valuing it around $1.5 trillion, the world's most valuable AI pure play.",
   "facts": [
    "Founded: 2021",
    "Founders: Dario Amodei, Daniela Amodei and others",
@@ -352,8 +352,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Anthropic&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390493127,
-   "fetched": "2026-12-09",
+   "rev": 1391436034,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -385,8 +385,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Nvidia&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390541829,
-   "fetched": "2026-12-09",
+   "rev": 1391459475,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -414,8 +414,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Samsung_Electronics&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390518861,
-   "fetched": "2026-12-09",
+   "rev": 1390932123,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -445,8 +445,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Sony&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390387427,
-   "fetched": "2026-12-09",
+   "rev": 1391275096,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -475,8 +475,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Nintendo&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390386876,
-   "fetched": "2026-12-09",
+   "rev": 1390992023,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -506,8 +506,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Toyota&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390390236,
-   "fetched": "2026-12-09",
+   "rev": 1391322402,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -537,8 +537,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Walmart&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390387995,
-   "fetched": "2026-12-09",
+   "rev": 1391454536,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -569,8 +569,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=The_Coca-Cola_Company&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390436029,
-   "fetched": "2026-12-09",
+   "rev": 1391016069,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -599,8 +599,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=McDonald's&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390479692,
-   "fetched": "2026-12-09",
+   "rev": 1391308133,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -632,8 +632,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Nike,_Inc.&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389155283,
-   "fetched": "2026-12-09",
+   "rev": 1391059381,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -664,8 +664,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=The_Walt_Disney_Company&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390388270,
-   "fetched": "2026-12-09",
+   "rev": 1391289512,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -697,8 +697,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Spotify&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389530533,
-   "fetched": "2026-12-09",
+   "rev": 1391160451,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -732,8 +732,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=North_Korea&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390461338,
-   "fetched": "2026-12-09",
+   "rev": 1390664390,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -765,7 +765,7 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
    "rev": 1390501759,
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -799,8 +799,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=United_States&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390245556,
-   "fetched": "2026-12-09",
+   "rev": 1391418579,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -834,8 +834,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=United_Kingdom&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390255959,
-   "fetched": "2026-12-09",
+   "rev": 1391212291,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -868,8 +868,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=China&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390540268,
-   "fetched": "2026-12-09",
+   "rev": 1391076625,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -900,8 +900,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=India&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389224449,
-   "fetched": "2026-12-09",
+   "rev": 1391470867,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -931,8 +931,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Japan&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390354572,
-   "fetched": "2026-12-09",
+   "rev": 1390690230,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -963,8 +963,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Russia&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390454201,
-   "fetched": "2026-12-09",
+   "rev": 1391473400,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -976,7 +976,7 @@
    "germany",
    "federal republic of germany"
   ],
-  "summary": "Germany, officially the Federal Republic of Germany, is a country in Western and Central Europe. It lies between the Baltic Sea and the North Sea to the north with the Alps to the south. Its 16 constituent states have a total population of over 83 million, making it the most populous member state of the European Union (EU). Germany borders Denmark to the north; Poland and the Czech Republic to the east; Austria and Switzerland to the south; and France, Luxembourg, Belgium, and the Netherlands to the west.",
+  "summary": "Germany, officially the Federal Republic of Germany, is a country in Western and Central Europe. It lies between the Baltic Sea and the North Sea to the north with the Alps to the south. Its 16 constituent states have a combined area of 357,022 km2 (137,847 sq mi) with a total population of over 83 million, making it the most populous member state of the European Union (EU). Germany borders Denmark to the north; Poland and the Czech Republic to the east; Austria and Switzerland to the south; and France, Luxembourg, Belgium, and the Netherlands to the west.",
   "facts": [
    "Capital: Berlin",
    "Official language: German",
@@ -995,8 +995,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Germany&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390429644,
-   "fetched": "2026-12-09",
+   "rev": 1391296125,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1026,8 +1026,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=France&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1389918345,
-   "fetched": "2026-12-09",
+   "rev": 1391436828,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1058,7 +1058,7 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
    "rev": 1389645936,
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1090,7 +1090,7 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
    "rev": 1390187338,
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1102,7 +1102,7 @@
    "new zealand",
    "aotearoa"
   ],
-  "summary": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the Polynesia region of Oceania, in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu)—and over 700 smaller islands. It is the sixth-largest island country by area and lies east of Australia across the Tasman Sea and south of the islands of New Caledonia, Fiji, and Tonga.",
+  "summary": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu)—and over 700 smaller islands. It is the sixth-largest island country by area and lies east of Australia across the Tasman Sea and south of the islands of New Caledonia, Fiji, and Tonga. The country's varied topography and sharp mountain peaks, including the Southern Alps (Kā Tiritiri o te Moana), owe much to tectonic uplift and volcanic eruptions.",
   "facts": [
    "Capital: Wellington",
    "Official languages: English, Māori, New Zealand Sign Language",
@@ -1121,8 +1121,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=New_Zealand&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390550165,
-   "fetched": "2026-12-09",
+   "rev": 1391455884,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1153,8 +1153,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Brazil&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390101735,
-   "fetched": "2026-12-09",
+   "rev": 1391020396,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1184,8 +1184,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Mexico&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390294114,
-   "fetched": "2026-12-09",
+   "rev": 1391436891,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1216,7 +1216,7 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
    "rev": 1390298233,
-   "fetched": "2026-12-09",
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1227,7 +1227,7 @@
   "aliases": [
    "spain"
   ],
-  "summary": "Spain, officially the Kingdom of Spain, is a country in Southern and Western Europe with territories in North Africa. Featuring the southernmost point of continental Europe, it is the largest country in Southern Europe and the fourth-most populous member state of the European Union (EU). Spanning the majority of the Iberian Peninsula, its territory also includes the Canary Islands in the Eastern Atlantic Ocean; the Balearic Islands in the Western Mediterranean Sea; and the autonomous cities of Ceuta and Melilla in North Africa.",
+  "summary": "Spain, officially the Kingdom of Spain, is a country in Southern and Western Europe with territories in North Africa. Featuring the southernmost point of continental Europe, it is the largest country in Southern Europe and the fourth-most populous member state of the European Union (EU), with its respectively 17 and two autonomous communities and cities having a combined area of 506,030 km2 (195,380 sq mi) and a population of nearly 50 million.",
   "facts": [
    "Capital: Madrid",
    "Official language: Spanish (Castilian)",
@@ -1246,8 +1246,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Spain&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390148098,
-   "fetched": "2026-12-09",
+   "rev": 1391306329,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1278,8 +1278,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Iran&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390260767,
-   "fetched": "2026-12-09",
+   "rev": 1391233487,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1309,8 +1309,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Egypt&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390294760,
-   "fetched": "2026-12-09",
+   "rev": 1391100848,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1340,8 +1340,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Nigeria&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390524922,
-   "fetched": "2026-12-09",
+   "rev": 1391224122,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1371,8 +1371,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=South_Africa&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390188582,
-   "fetched": "2026-12-09",
+   "rev": 1391028326,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1402,8 +1402,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Indonesia&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390183729,
-   "fetched": "2026-12-09",
+   "rev": 1391235237,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  },
@@ -1435,8 +1435,8 @@
    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Turkey&action=history",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "rev": 1390548399,
-   "fetched": "2026-12-09",
+   "rev": 1391109118,
+   "fetched": "2026-12-14",
    "shortened": true
   }
  }
